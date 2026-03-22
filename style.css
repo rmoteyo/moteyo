@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif ;
+}
+body{
+    display: flex;
+    justify-content:center ;
+   align-items :center;
+     background-color: rgb(194, 237, 243);
+     background:linear-gradient(to right,rgb(204, 232, 238) ,rgb(174, 214, 233));
+     flex-direction:column;
+     height: 100vh;
+}
+.container{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
+    padding: 20px;
+    width: 800px;
+    max-width: 100%;
+    position: relative;
+    overflow: hidden;
+    min-height: 480px;
+}
+.container p{
+    font-size :14px;
+    letter-spacing: normal;
+    margin: 20px,0;
+}
+.container span{
+    font-size 12px;
+}
+.container a {
+    color: rgb(14, 13, 13);
+    margin: 15px 0px 10px;
+}
+.container button{
+    background-color: rgb(61, 111, 219);
+    text-transform: uppercase;
+    font-size: bold;
+    border: 1px solid transparent;
+    padding: 10px 45px ;
+    font-weight: 600;
+    color :white;
+    border-radius:20px;
+    margin-top:10px;
+    cursor:pointer;
+}
+.container button.hidden{
+    background-color: transparent;
+    color:white;
+}
+.container form{
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    flex-direction: column;
+    max-height: 100%;
+    
+
+}
+.container input{
+    width:100%;
+    padding: 10px 15px;
+    font-size: 10px;
+    border-radius: 8px;
+    margin: 5px;
+   background-color: rgb(240, 244, 245);
+   border: none;
+   outline: none;
+
+}
+.form-container{
+    position:absolute;
+    top: 0;
+    height: 100%;
+    transition: all 0.6s ease-in-out;
+
+}
+.sign-in{
+    left:0;
+    width: 50%;
+    z-index:2;
+}
+
+
+
+
+

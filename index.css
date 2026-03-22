@@ -1,0 +1,18 @@
+body{
+    background-color: wite;
+    margin: 5px 10px;
+    padding: 6px 10px;
+}
+.space1{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+}
+h2{
+    color: orange;
+    font-size: 50px;
+}
+label{
+    font-style: bold;
+    font-size: 20px;
+    color: orange;
+}
